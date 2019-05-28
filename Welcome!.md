@@ -1,0 +1,1 @@
+Welcome to the official wiki for BBaoVanC/NameGenerator!
